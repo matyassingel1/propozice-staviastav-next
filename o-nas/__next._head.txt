@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[23356,["/propozice-staviastav-next/_next/static/chunks/0n3fiwnvd1oxo.js","/propozice-staviastav-next/_next/static/chunks/10ou6nh7jn5.j.js"],"ViewportBoundary"]
+3:I[23356,["/propozice-staviastav-next/_next/static/chunks/0n3fiwnvd1oxo.js","/propozice-staviastav-next/_next/static/chunks/10ou6nh7jn5.j.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Firma — STAVIASTAV s.r.o. | Stavební společnost Ostrava od roku 2007"}],["$","meta","1",{"name":"description","content":"STAVIASTAV s.r.o. je ostravská stavební firma založená 2. února 2007. Dvě divize — dopravní stavby a pozemní stavitelství. Jednatel Dalibor Hill. ISO 9001 · 14001 · 18001."}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"FQwLKY297KAHieyB59a6t"}
